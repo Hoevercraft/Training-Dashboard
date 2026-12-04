@@ -1,0 +1,10 @@
+# Secrets und lokale Claude-Dateien
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
+.DS_Store
+
+# Netlify CLI
+.netlify/
